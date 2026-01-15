@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sujith Gaddam | Full-Stack Innovator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Outfit:wght@300;600;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #050505;
+            --card-bg: #111111;
+            --primary: #00f2ff; /* Cyber Cyan */
+            --secondary: #7000ff; /* Electric Purple */
+            --text-white: #ffffff;
+            --text-gray: #a0a0a0;
+            --gradient: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background-color: var(--bg-dark); 
+            color: var(--text-white); 
+            font-family: 'Outfit', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        .glow {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(112, 0, 255, 0.05) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center;
+            padding: 0 5%;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 8px 16px; border-radius: 100px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase;
+            color: var(--primary); margin-bottom: 20px;
+        }
+
+        h1 { 
+            font-size: clamp(3rem, 8vw, 6rem); font-family: 'Space Grotesk', sans-serif;
+            font-weight: 900; line-height: 1; margin-bottom: 20px;
+            background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc { font-size: 1.2rem; color: var(--text-gray); max-width: 600px; margin-bottom: 40px; }
+
+        /* Recruiter Quick View Card */
+        .fast-pass {
+            background: var(--card-bg); border: 1px solid rgba(255,255,255,0.1);
+            padding: 40px; border-radius: 24px; max-width: 900px; width: 100%;
+            margin: -100px auto 100px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .stat h3 { color: var(--primary); font-size: 2rem; }
+        .stat p { font-size: 0.9rem; color: var(--text-gray); }
+
+        /* Projects */
+        .section { padding: 100px 10%; }
+        h2 { font-family: 'Space Grotesk'; font-size: 2.5rem; margin-bottom: 50px; }
+
+        .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+
+        .p-card {
+            background: var(--card-bg); border-radius: 30px; padding: 40px;
+            border: 1px solid rgba(255,255,255,0.05); position: relative;
+            transition: 0.4s ease; cursor: default;
+        }
+
+        .p-card:hover { border-color: var(--primary); transform: translateY(-5px); }
+
+        .p-card h3 { font-size: 1.8rem; margin-bottom: 15px; }
+        .p-card p { color: var(--text-gray); margin-bottom: 25px; }
+
+        .tech-stack { display: flex; gap: 10px; flex-wrap: wrap; }
+        .tech-tag { font-size: 0.75rem; color: var(--text-white); background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 5px; }
+
+        /* Contact Button */
+        .btn {
+            padding: 18px 40px; border-radius: 12px; font-weight: 700;
+            text-decoration: none; display: inline-block; transition: 0.3s;
+            background: var(--gradient); color: white; border: none;
+        }
+        .btn:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(0, 242, 255, 0.3); }
+
+        @media (max-width: 768px) {
+            .project-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 3.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="glow"></div>
+
+    <header>
+        <div class="badge">Open to Opportunities</div>
+        <h1>SUJITH GADDAM</h1>
+        <p class="hero-desc">B.Tech IT Student @ SNIST | Full-Stack Developer specializing in high-impact Civic Tech and Scalable Architectures.</p>
+        <div style="display: flex; gap: 20px;">
+            <a href="https://linkedin.com/in/sujithgaddam" class="btn">View LinkedIn</a>
+            <a href="mailto:your-email@example.com" class="btn" style="background: transparent; border: 1px solid white;">Contact Me</a>
+        </div>
+    </header>
+
+    <div class="fast-pass">
+        <div class="stat"><h3>10K+</h3><p>Potential Users Impacted</p></div>
+        <div class="stat"><h3>20+</h3><p>Tech Skills Mastered</p></div>
+        <div class="stat"><h3>2027</h3><p>B.Tech Grad Year</p></div>
+        <div class="stat"><h3>Full-Stack</h3><p>Focus Area</p></div>
+    </div>
+
+    <section class="section">
+        <h2>Featured Work</h2>
+        <div class="project-grid">
+            <div class="p-card">
+                <div style="color: var(--primary); font-weight: 600; margin-bottom: 10px;">FLAGSHIP PROJECT</div>
+                <h3>FixMyStreet</h3>
+                <p>An end-to-end civic reporting platform utilizing Node.js and Google Maps API to streamline infrastructure reporting for citizens.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">JavaScript (ES6)</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Google Maps API</span>
+                    <span class="tech-tag">Leaflet.js</span>
+                </div>
+            </div>
+
+            <div class="p-card">
+                <div style="color: var(--secondary); font-weight: 600; margin-bottom: 10px;">INSTITUTIONAL PROJECT</div>
+                <h3>SNIST Portal Enhancements</h3>
+                <p>Customizing user interfaces and workflows for student-led data management within the Srinidhi Institute ecosystem.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">Tailwind CSS</span>
+                    <span class="tech-tag">UI/UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: #0a0a0a;">
+        <h2>Technical Core</h2>
+        <div class="tech-stack" style="gap: 20px;">
+            <div class="p-card" style="padding: 20px; text-align: center;"><strong>Frontend:</strong> React, JavaScript, CSS3, HTML5</div>
+            <div class="p-card" style="padding: 20px; text-align: center;"><strong>Backend:</strong> Node.js, Express, REST APIs</div>
+            <div class="p-card" style="padding: 20px; text-align: center;"><strong>DevTools:</strong> Git, GitHub, Windsurf, VS Code</div>
+        </div>
+    </section>
+
+    <footer style="padding: 60px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
+        <p style="color: var(--text-gray);">Designed for Impact by Sujith Gaddam &copy; 2026</p>
+    </footer>
+</body>
+</html>
